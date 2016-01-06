@@ -6,9 +6,9 @@ Report generation via the Platform requires communication between the underlying
 
 Examples of original Access `SQL` queries that have been processed for use in R can be found in the `Code` section of this repository.  All have a prefix of `Qry`, a suffix of `.sql`, and have text-file icons.  Use these as a guide when updating any new batch of `SQL` code.  
 
-1.  **Comments** In this project, Connie Shannon, a CAMP RST contractor, writes all Access queries for use in the R code.  However, her queries are not generally readable by R (and `RODBC`) for direct use in R scripts.  Modifications must first be made to text files containing her queries.  This list attempts to enumerate the necessary changes.  
+In this project, Connie Shannon, a CAMP RST contractor, writes all Access queries for use in the R code.  However, her queries are not generally readable by R (and `RODBC`) for direct use in R scripts.  Modifications must first be made to text files containing her queries.  This list attempts to enumerate the necessary changes.  
 
-    Most `SQL` scripts developed by Connie contain helpful comments.  While helpful, RODBC must be made to recognize that these are in fact comments, and not developed `SQL` strings.  Use a double hyphen (`--`) to demonstrate to `RODBC` a comment for which processing is unnecessary.  For example, 
+1.  **Comments**  Most `SQL` scripts developed by Connie contain helpful comments.  While helpful, RODBC must be made to recognize that these are in fact comments, and not developed `SQL` strings.  Use a double hyphen (`--`) to demonstrate to `RODBC` a comment for which processing is unnecessary.  For example, 
 
         -- This is a comment and won't be read
 

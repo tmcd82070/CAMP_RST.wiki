@@ -16,7 +16,7 @@ In this project, Connie Shannon, a CAMP RST contractor, writes all Access querie
 
         SELECT * FROM THIS.TABLE.HERE
 
-    forces `RODBC` to act.  Note that comments need only be entered on the left.  Additionally, the space following the double hyphen is unnecessary.  However, it makes comments more readable.  
+    forces `RODBC` to act.  Note that double hyphens need only be entered on the left.  Additionally, the space following the double hyphen is unnecessary.  However, it makes comments more readable.  
 
 2.  **Variables**  Many `SQL` queries developed for the Platform require subsetting the data to chinook salmon via `SQL WHERE` clauses.  However, in most cases, if not all, the R code has been developed to allow for selection of any piscine species.  This means that the `WHERE` clause is a variable set by the user.  It also means that this variable quantity must be passed from R to Access.  Within the database, chinook salmon have the character identifier `'161980'`.  
 
